@@ -1,6 +1,7 @@
 Welcome to the frog-finder wiki!
 
 Unimplemented/undocumented level ideas:
+  * Smallest island; the map is split into 3-5 connected islands. The islands are sometimes completely isolated, or sometimes isolated by blank cards. The smallest island is all lizards and frogs. The others are fish and sharks. On the harder difficulties, the two small islands are very close in size.
   * Fruit maze: 0-6 fruits are revealed. A maze leads you to a fruit. You must find two fruits which match.
   * Multi word search: The word frog can be spelled out MANY ways in a grid. After you find a bunch of them, a frog is revealed.
   * The letters "F", "R", "O", "G" make a big square, rectangle or diamond. The dimensions are always odd (3x3, 3x5, 5x5, 5x7). After spelling 'frog' (or FRO) the frog is at the center.
@@ -9,4 +10,3 @@ Unimplemented/undocumented level ideas:
   * Maybe something like "Chicken Cha Cha Cha." A set of symbols are revealed. When you click a card its symbol has changed.
   * Maybe something like "Memorix 2." A bunch of cards are revealed in pairs which follow a pattern. Clicking pairs of cards is OK, but if you don't pair them up then a shark appears instead.
   * Maybe a "corner maze"
-  * Smallest island; the map is split into 3-5 connected islands. The smallest island is all lizards and frogs. The others are fish and sharks. On the harder difficulties, the two small islands are very close in size.
