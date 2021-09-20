@@ -10,3 +10,5 @@ Unimplemented/undocumented level ideas:
   * Maybe something like "Chicken Cha Cha Cha." A set of symbols are revealed. When you click a card its symbol has changed.
   * Maybe something like "Memorix 2." A bunch of cards are revealed in pairs which follow a pattern. Clicking pairs of cards is OK, but if you don't pair them up then a shark appears instead.
   * Maybe a "corner maze"
+  * Maybe something vaguely like minesweeper -- you click somewhere. lizards are safe (you can click their surroundings) and fish are dangerous (you can't click their surroundings unless it's also next to a lizard)
+  * Find the intersection of two lines... sharks are on the lines, but frogs are at the intersections. something (fish?) warns you when you're near a line.
