@@ -9,3 +9,4 @@ Unimplemented/undocumented level ideas:
   * Maybe something like "Chicken Cha Cha Cha." A set of symbols are revealed. When you click a card its symbol has changed.
   * Maybe something like "Memorix 2." A bunch of cards are revealed in pairs which follow a pattern. Clicking pairs of cards is OK, but if you don't pair them up then a shark appears instead.
   * Maybe a "corner maze"
+  * Smallest island; the map is split into multiple connected islands. The smallest island is all lizards and frogs. The others are fish and sharks
