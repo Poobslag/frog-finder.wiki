@@ -1,6 +1,7 @@
 Welcome to the frog-finder wiki!
 
-Unimplemented/undocumented level ideas:
+# Level Ideas
+
   * Smallest island; the map is split into 3-5 connected islands. The islands are sometimes completely isolated, or sometimes isolated by blank cards. The smallest island is all lizards and frogs. The others are fish and sharks. On the harder difficulties, the two small islands are very close in size.
   * Fruit maze: 0-6 fruits are revealed. A maze leads you to a fruit. You must find two fruits which match.
   * Multi word search: The word frog can be spelled out MANY ways in a grid. After you find a bunch of them, a frog is revealed.
@@ -12,3 +13,15 @@ Unimplemented/undocumented level ideas:
   * Maybe a "corner maze"
   * Maybe something vaguely like minesweeper -- you click somewhere. lizards are safe (you can click their surroundings) and fish are dangerous (you can't click their surroundings unless it's also next to a lizard)
   * Find the intersection of two lines... sharks are on the lines, but frogs are at the intersections. something (fish?) warns you when you're near a line.
+
+# Good Frog names
+
+## A-E
+Greg
+## F-J
+## K-O
+Mop
+## P-T
+Scrubbo
+Tulip
+## U-Z
