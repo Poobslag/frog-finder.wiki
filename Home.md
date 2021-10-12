@@ -24,3 +24,93 @@ Mop
 Scrubbo
 Tulip
 ## U-Z
+
+# Progression ideas
+
+Left room: There is a place to change your settings and manage your save data.
+
+  * A door in the left room lets you load other save states. Clicking it changes the wallpaper, and all your found frogs leave.
+  * As you progress through the game, there are more and more frogs. The first frog you find is a frog who counts your frogs and sharks.
+  * There is a button you can click to decrease your frog count down to 1 (by fibonacci numbers). And, to decrease your shark count down to 1. Clicking it another time displays a popup something like 💣🐸? (♥🐸) (💣🐸) and a followup popup, 💣🐸?! (♥🐸) (💣🐸) and deletes your save data.
+  * You can change your sound/music volume.
+  * There is a frog band which plays the music, and you can watch them. You can also tip them.
+  * There is a wall of frog and shark photos. You can click them and it changes to another animation frame.
+
+Right room: There is a place to solve jigsaw puzzles
+
+  * Every frog you find gets you a puzzle piece, up to six. A button on the main screen shows you how many pieces you have.
+  * Thematically, an artist frog is painting a picture and you are helping them.
+  * The puzzle starts with its corners filled in, and it shows you an edge piece. Clicking where the piece goes adds it to the puzzle. Clicking wrong loses the piece.
+  * The puzzles start out 3x3, and go up to 4x4, 5x5, 6x6, 7x7...
+  * With every puzzle you solve, your puzzle piece limit increases from 6 to 7, to 8, to 9...
+  * After you solve all the puzzles (I can only draw so many!) the rest of the puzzles are sold for money. Then the artist's room starts getting nicer and nicer things in it.
+  * All of the levels tell a little 4 part story. They show up out-of-order in a gallery page. But if you place them in order, they glow and stay in place.
+  * You can also tip them.
+
+# Lyrics
+
+## Lyrics for a cute frog song
+
+```
+1 (uryyb)
+1 (sevraq)
+4 (gunax lbh fb zhpu)
+
+7 (ubj qvq lbh svaq fb znal sebtf?)
+7 (gunax lbh sbe svaqvat nyy bs hf)
+9 (gunax lbh sbe svaqvat zl tnzr, v ubcr lbh)
+2 (yvxrq vg)
+
+7 (v ubcr vg urycrq lbh srry unccl)
+7 (naq v ubcr lbh uryc lbhe sevraqf)
+4 (srry unccl gbb fbzrgvzrf)
+8 (gung'f jung yvsr vf nyy nobhg, vfa'g vg?)
+3 (jryy v guvax)
+
+3, 3 (lbh fubhyq gel / gb znxr bguref)
+3, 3 (srry unccl gung / gurl sbhaq lbh)
+2 (whfg yvxr)
+
+6 (v sryg jura lbh sbhaq zr)
+7 (cyrnfr qba'g znxr lbhefrys uneq gb svaq)
+5 (rirelobql jnagf gb svaq lbh)
+4 (lbh ner n gernfher)
+
+12 (gunax lbh sbe svaqvat zr naq gunax lbh sbe svaqvat zl sevraqf)
+1 (sebt fbhaq)
+```
+
+## Lyrics for a less cute shark song
+
+```
+1 (uryyb)
+1 (sevraq)
+4 (gunax lbh fb zhpu)
+
+-lbh sbhaq fb znal bs hf
+7 (ubj qvq lbh svaq fb znal funexf?)
+7 (gunax lbh sbe svaqvat nyy bs hf)
+9 (vg jnf avpr bs lbh gb yrg hf funexf)
+2 (rng lbh)
+
+-fbeel nobhg rngvat lbh. jr srry onq
+7 (ohg vg znxrf hf srry fyvtugyl thvygl)
+7 (v org lbh fbzrgvzrf srry thvygl gbb)
+4 (nobhg jung lbh rng)
+8 (gung'f jung yvsr vf nyy nobhg, vfa'g vg?)
+3 (jryy v guvax)
+
+-jr guvax vg'f orggre gb rng gur fghcvqre barf
+3, 3 (gung jr obgu / srry yrff thvygl)
+3, 3 (jura bhe sbbq / unf ab oenva)
+2 (fb znlor...)
+
+- gel gb or yrff fghcvq naq znlor jr'yy rng lbh yrff
+6 (gel gb hfr lbhe oenva zber)
+7 (naq v'yy gel gb rng lbh yrff)
+5 (v zvtug rng lbh naljnl)
+4 (lbh ner fb gnfgl)
+
+12 (gunax lbh svaqvat zl sevraqf naq sbe yrggvat hf rng lbh)
+1 (funex fbhaq)
+```
