@@ -39,8 +39,8 @@ Left room: There is a place to change your settings and manage your save data.
 
 Right room: There is a place to solve jigsaw puzzles
 
-  * Every frog you find gets you a puzzle piece, up to six. A button on the main screen shows you how many pieces you have.
-  * Thematically, an artist frog is painting a picture and you are helping them.
+  * Every shark or frog you find gets you a puzzle piece, up to six. A button on the main screen shows you how many pieces you have.
+  * Thematically, an artist frog is painting a picture and you are helping them. An artist shark is also painting a picture, you are helping them too.
   * The puzzle starts with its corners filled in, and it shows you an edge piece. Clicking where the piece goes adds it to the puzzle. Clicking wrong loses the piece.
   * The puzzles start out 3x3, and go up to 4x4, 5x5, 6x6, 7x7...
   * With every puzzle you solve, your puzzle piece limit increases from 6 to 7, to 8, to 9...
