@@ -115,3 +115,5 @@ Right room: There is a place to solve jigsaw puzzles
 12 (gunax lbh svaqvat zl sevraqf naq sbe yrggvat hf rng lbh)
 1 (funex fbhaq)
 ```
+
+(maybe the shark puts on a little bib before he chases after you. and, maybe his friends all eat your entire hand one bite at a time)
