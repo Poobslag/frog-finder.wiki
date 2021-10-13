@@ -35,7 +35,7 @@ Left room: There is a place to change your settings and manage your save data.
     * (After deleting your save data, there is a button which lets a lamp in with a frog genie. And then, rubbing the lamp summons the genie. And the first two wishes are for frivolous game show prize like things -- jet skis, gamer chairs, etc. The third wish prompts you to bring your frog friends back, ❤🐸? (💣🐸) (♥🐸) ... ❤❤❤🐸? (💣🐸) (♥🐸))
   * You can change your sound/music volume.
   * There is a frog band which plays the music, and you can watch them. You can also tip them.
-  * There is a wall of frog and shark photos. You can click them and it changes to another animation frame.
+  * There is a mural of frog and shark photos. You can drop your found frogs and sharks into the mural to make a little scene. They all have a place they belong, but the game doesn't tell you that.
 
 Right room: There is a place to solve jigsaw puzzles
 
