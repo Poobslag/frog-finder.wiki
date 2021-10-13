@@ -107,9 +107,9 @@ Right room: There is a place to solve jigsaw puzzles
 2 (fb znlor...)
 
 - gel gb or yrff fghcvq naq znlor jr'yy rng lbh yrff
-6 (gel gb hfr lbhe oenva zber)
-7 (naq v'yy gel gb rng lbh yrff)
-5 (v zvtug rng lbh naljnl)
+6 (vs lbh hfr lbhe oenva zber)
+7 (znlor v'yy jnag gb rng lbh yrff)
+5 (v'yy cebonoyl rng lbh naljnl)
 4 (lbh ner fb gnfgl)
 
 12 (gunax lbh svaqvat zl sevraqf naq sbe yrggvat hf rng lbh)
