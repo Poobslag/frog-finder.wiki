@@ -49,7 +49,7 @@ Right room: There is a place to solve jigsaw puzzles
   * All of the levels tell a little 4 part story. They show up out-of-order in a gallery page. But if you place them in order, they glow and stay in place.
   * You can also tip them.
 
-# Lyrics
+# Ending Ideas
 
 ## Lyrics for a cute frog song
 
@@ -118,3 +118,13 @@ Right room: There is a place to solve jigsaw puzzles
 ```
 
 (maybe the shark puts on a little bib before he chases after you. and, maybe his friends all eat your entire hand one bite at a time)
+
+## Seven Frogs
+
+read 📚, write 🖊, play 🎸, listen 🎧, art 🖌, look 👀, love 🤗
+
+There are many frogs. But we are all special. We all love to be found.
+
+You are a frog. You are special too.
+
+Come find us!
