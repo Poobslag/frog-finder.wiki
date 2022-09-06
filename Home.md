@@ -2,6 +2,7 @@ Welcome to the frog-finder wiki!
 
 # Level Ideas
 
+  * It's right here you idiot; There is a shark with an arrow pointing towards a card. That card also has a shark. Or a frog with an arrow pointing towards a card. That card also has a frog.
   * Smallest island; the map is split into 3-5 connected islands. The islands are sometimes completely isolated, or sometimes isolated by blank cards. The smallest island is all lizards and frogs. The others are fish and sharks. On the harder difficulties, the two small islands are very close in size.
   * Multi word search: The word frog can be spelled out MANY ways in a grid. After you find a bunch of them, a frog is revealed.
   * The letters "F", "R", "O", "G" make a big square, rectangle or diamond. The dimensions are always odd (3x3, 3x5, 5x5, 5x7). After spelling 'frog' (or FRO) the frog is at the center.
