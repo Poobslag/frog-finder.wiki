@@ -14,6 +14,7 @@ Welcome to the frog-finder wiki!
   * Maybe a "corner maze"
   * Maybe something vaguely like minesweeper -- you click somewhere. lizards are safe (you can click their surroundings) and fish are dangerous (you can't click their surroundings unless it's also next to a lizard)
   * Find the intersection of two lines... sharks are on the lines, but frogs are at the intersections. something (fish?) warns you when you're near a line.
+  * It's always in the same place; A complex-looking pattern of islands. The frog never moves, it is always on the same exact square.
 
 # Good Frog names
 
