@@ -2,6 +2,7 @@ Welcome to the frog-finder wiki!
 
   * [[Level Ideas]]
   * [[Progression Ideas]]
+  * [[Refactoring Week]]
 
 # Good Frog names
 
