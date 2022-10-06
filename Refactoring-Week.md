@@ -1,0 +1,1 @@
+  * Avoid 'yield(get_tree().create_timer' calls, they are susceptible to warnings and bugs when scenes unload
