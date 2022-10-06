@@ -1,1 +1,5 @@
+Refactoring week occurs every two months. It's good for code to have time to rest, where we can clean up technical debt.
+
+# Refactoring backlog
+
   * Avoid 'yield(get_tree().create_timer' calls, they are susceptible to warnings and bugs when scenes unload
