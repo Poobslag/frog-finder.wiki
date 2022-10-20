@@ -1,6 +1,6 @@
 Assets are drawn in Clip Studio Paint.
 
-The outlines are drawn using a 10 px 'Real G-Pen' tool with pen pressure at 40%.
+The outlines are drawn using a 10 px 'Real G-Pen' tool with pen pressure at 40%. Outlines for an object are a darker version of the dominant color. We avoid using multiple colors for outlines.
 
 ![image](https://user-images.githubusercontent.com/5902413/197030706-4fc0de67-9bd6-4c17-aa18-6be4d660ef77.png)
 
