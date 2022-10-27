@@ -11,4 +11,5 @@
   * Maybe something vaguely like minesweeper -- you click somewhere. lizards are safe (you can click their surroundings) and fish are dangerous (you can't click their surroundings unless it's also next to a lizard)
   * Find the intersection of two lines... sharks are on the lines, but frogs are at the intersections. something (fish?) warns you when you're near a line.
   * It's always in the same place; A complex-looking pattern of islands. The frog never moves, it is always on the same exact square.
+    * A slightly less dumb (more dumb?) version of the above idea; the frog is always the middle card of the third row, unless the third row is empty, in which case it is in the exact same square. There is a signalling arrangement of cards (maybe some lizards/fish) so the player can easily recognize this level. Easy versions have an arrow pointing to the exact same square. Medium difficulty versions have the third row with a single card. Hard difficulty versions have the third row with 3-5 cards.
   * Tiny maze -- a little ~12 tile maze where the previous tiles are hidden aggressively, and reused in the path of the maze.
