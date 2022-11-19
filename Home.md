@@ -5,6 +5,8 @@ Welcome to the frog-finder wiki!
   * [[Refactoring Week]]
   * [[Art Details]]
 
+maybe give one or two of the songs froggier names. "current mood: 🐸", "where is the 🐸"
+
 # Good Frog names
 
 ## A-E
