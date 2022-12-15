@@ -2,8 +2,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
- * Replace/remove CuteButton. It's only used in one place (the ByeBye hand)
-----
- * Avoid 'yield(get_tree().create_timer' calls, they are susceptible to warnings and bugs when scenes unload
-----
- * PlayerData should be an autoload singleton.
+  * _The refactoring backlog is empty! Woo hoo!_
