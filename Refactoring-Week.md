@@ -5,3 +5,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * `RunningShark` and `RunningFrog` could use more comments, for stuff like `PINCER_DISTANCE`
   * `IntermissionPanel` should use onready variables for things like `$Creatures`
   * Running frog animation should face right, not left
+  * Frog's `move()` method has a slightly ambiguous name, and could be something like `update_position`
