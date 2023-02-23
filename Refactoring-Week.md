@@ -9,3 +9,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * Sort `card-arrangements.gd` fields (public/private are out of order)
   * Remove redundant parentheses from running-shark.gd line 102; `... < BITE_DISTANCE):`
   * IntermissionPanelDemo's "show card" key doesn't work anymore
+  * IntermissionPanel's `_spawn_shark` and `_spawn_frog` method have identical code for generating the spawn point
