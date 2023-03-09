@@ -2,7 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Frog's `move()` method has a slightly ambiguous name, and could be something like `update_position`
   * Remove redundant parentheses from running-shark.gd line 102; `... < BITE_DISTANCE):`
 ----
   * IntermissionPanel's `_spawn_shark` and `_spawn_frog` method have identical code for generating the spawn point
