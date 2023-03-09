@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Remove redundant parentheses from running-shark.gd line 102; `... < BITE_DISTANCE):`
-----
   * IntermissionPanel's `_spawn_shark` and `_spawn_frog` method have identical code for generating the spawn point
   * Running frog animation should face right, not left
   * IntermissionPanelDemo's "show card" key doesn't work anymore
