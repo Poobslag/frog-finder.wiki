@@ -2,4 +2,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * _The refactoring backlog is empty! Hooray!_
+  * All levels are named '...LevelRules.tscn' except for Fruit Maze, which is just 'FruitMazeRules.tscn'. Maybe that's better, but they should all be the same
