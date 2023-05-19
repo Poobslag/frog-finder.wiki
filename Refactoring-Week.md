@@ -6,3 +6,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * 64c8db62416892 broke a lot of code because it called `show_front` before the onready variables were initialized. We fixed this in the short term by moving the `show_front` calls after the card is initialized, but a better design would be to have a field like `front_shown` and `back_shown` which you set, and which then show the appropriate sprite in `_ready()`.
   * MusicPlayer references 'Tween' instead of 'SceneTreeTween' in its comments... and its code!!
   * Resolve "Blend File Format" warning
+  * IntermissionPanel doesn't use rounded-style-box.tres, it uses its own thing. Is this deliberate? It seems like an oversight
