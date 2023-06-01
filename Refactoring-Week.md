@@ -7,3 +7,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * MusicPlayer references 'Tween' instead of 'SceneTreeTween' in its comments... and its code!!
   * Resolve "Blend File Format" warning
   * IntermissionPanel doesn't use rounded-style-box.tres, it uses its own thing. Is this deliberate? It seems like an oversight
+  * GameplayPanel should be in its own scene, like IntermissionPanel and MainMenu Panel.
