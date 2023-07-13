@@ -2,8 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Fix functions missing type hint.
-  * Godot #58285 is closed, see if we can remove the workarounds.
   * Fix `MIN_VOLUME` comparisons to use `is_equal_approx`
   * Fix code ordering using [regexes pioneered in Turbo Fat](https://github.com/Poobslag/turbofat/wiki/guidelines#code-order).
 --------------------------------------------------------------------------------
