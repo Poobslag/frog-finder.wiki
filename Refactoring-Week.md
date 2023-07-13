@@ -12,6 +12,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
   * All levels are named '...LevelRules.tscn' except for Fruit Maze, which is just 'FruitMazeRules.tscn'. Maybe that's better, but they should all be the same
   * Resolve "Blend File Format" warning
   * IntermissionPanel doesn't use rounded-style-box.tres, it uses its own thing. Is this deliberate? It seems like an oversight
+  * Remove Godot #58285 workaround
 --------------------------------------------------------------------------------
   * GameplayPanel should be in its own scene, like IntermissionPanel and MainMenu Panel.
   * MusicPlayer references 'Tween' instead of 'SceneTreeTween' in its comments... and its code!!
