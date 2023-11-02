@@ -2,11 +2,6 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * Alphabetize IntermissionPanel keys (KEY_H is out of order)
-  * Rename IntermissionPanel/Creatures; it now has other things like beach balls sometimes. Turbo Fat calls this 'obstacles'
-  * Order autoload singletons. Alphabetical is fine.
-  * frodoku-rules.gd shouldn't repeat the three compare_by method names in so many places. It made a bug harder to fix.
-----
   * A few places had block comments starting with '#' instead of '##'. Add this to our delint rules.
 ----
   * Godot 4 won't let you export for Windows without making the version number something like '1.21.0.0'. Update our 'generate-export-presets' script to do this for us.
