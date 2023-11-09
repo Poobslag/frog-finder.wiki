@@ -2,5 +2,5 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * _The refactoring backlog is empty. Hooray!_
+  * Replace connect calls like `PlayerData.connect("world_index_changed", Callable(self, "_on_player_data_world_index_changed"))` with `PlayerData.world_index_changed.connect(_on_player_data_world_index_changed)`.
 
