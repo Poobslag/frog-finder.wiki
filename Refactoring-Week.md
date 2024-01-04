@@ -2,4 +2,4 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
-  * The refactoring backlog is empty. Hooray!
+  * _The refactoring backlog is empty. Hooray!_
