@@ -2,6 +2,7 @@ Refactoring week occurs every two months. It's good for code to have time to res
 
 # Refactoring backlog
 
+  * Add strong typing for dictionaries
   * Rename files to use snake case universally, not just for script files.
   * Add strong typing for arrays, `for name: String in names`
   * Prefer `:=` when the type is written on the same line as the assignment, otherwise prefer writing the type explicitly
